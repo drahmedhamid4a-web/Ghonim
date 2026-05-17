@@ -1,0 +1,2 @@
+import React from "react";
+export function Button({className="",variant="default",...props}){const base="inline-flex items-center justify-center rounded-md text-sm font-medium transition focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50";const variants={default:"bg-slate-900 text-white hover:bg-slate-800",outline:"border border-slate-200 bg-transparent hover:bg-slate-100"};return <button className={`${base} ${variants[variant]||variants.default} ${className}`} {...props}/>}
